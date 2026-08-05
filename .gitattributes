@@ -1,0 +1,8 @@
+* text=auto
+*.xml text
+*.md text
+*.py text
+*.cfg text
+*.rslib binary
+*.modx text eol=crlf
+*.step text eol=crlf
